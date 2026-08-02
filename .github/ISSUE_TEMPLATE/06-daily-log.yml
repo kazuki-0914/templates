@@ -3,6 +3,8 @@ description: 日々の活動記録
 title: "[Daily] "
 labels:
   - daily
+assignees: 
+- kazuki-0914
 
 body:
   - type: input

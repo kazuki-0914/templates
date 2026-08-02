@@ -3,7 +3,6 @@ description: 作業タスク
 title: "[Task] "
 labels:
   - task
-projects: ["Personal OS"] 
 assignees: 
 - kazuki-0914
 

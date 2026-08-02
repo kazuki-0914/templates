@@ -3,6 +3,8 @@ description: 不具合報告
 title: "[Bug] "
 labels:
   - bug
+assignees: 
+- kazuki-0914
 
 body:
   - type: textarea

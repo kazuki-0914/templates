@@ -3,6 +3,8 @@ description: 学習記録・技術メモ
 title: "[Learning] "
 labels:
   - learning
+assignees: 
+- kazuki-0914
 
 body:
   - type: input

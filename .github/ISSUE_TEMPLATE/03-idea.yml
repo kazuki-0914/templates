@@ -3,6 +3,8 @@ description: アイデア・構想
 title: "[Idea] "
 labels:
   - idea
+assignees: 
+- kazuki-0914
 
 body:
   - type: input
