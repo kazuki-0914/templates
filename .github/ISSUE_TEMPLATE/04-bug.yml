@@ -1,0 +1,33 @@
+name: Bug
+description: 不具合報告
+title: "[Bug] "
+labels:
+  - bug
+
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 発生した問題
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 再現手順
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待する結果
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: 環境
+
+  - type: textarea
+    id: memo
+    attributes:
+      label: 補足

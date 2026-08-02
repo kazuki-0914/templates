@@ -1,0 +1,33 @@
+name: Research
+description: 技術・市場調査
+title: "[Research] "
+labels:
+  - research
+
+body:
+  - type: input
+    id: theme
+    attributes:
+      label: 調査テーマ
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景
+
+  - type: textarea
+    id: questions
+    attributes:
+      label: 調査したいこと
+
+  - type: textarea
+    id: result
+    attributes:
+      label: 調査結果
+
+  - type: textarea
+    id: next
+    attributes:
+      label: 次のアクション

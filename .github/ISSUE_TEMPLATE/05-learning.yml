@@ -1,0 +1,49 @@
+name: Learning
+description: 学習記録・技術メモ
+title: "[Learning] "
+labels:
+  - learning
+
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: 学習テーマ
+      description: 何について学ぶか
+      placeholder: GitHub Actions
+    validations:
+      required: true
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 学習目的
+      description: なぜ学ぶのか
+    validations:
+      required: true
+
+  - type: textarea
+    id: learned
+    attributes:
+      label: 学んだこと
+      description: 学習内容・ポイント
+
+  - type: textarea
+    id: practice
+    attributes:
+      label: 試したこと
+      description: 実際に手を動かした内容
+
+  - type: textarea
+    id: output
+    attributes:
+      label: 成果物
+      description: 作成したコード・Markdown・Repository・URLなど
+
+  - type: textarea
+    id: next
+    attributes:
+      label: 次にやること
+      placeholder: |
+        - GitHub ActionsでCIを作る
+        - Pagesを公開する

@@ -1,0 +1,57 @@
+name: Daily Log
+description: 日々の活動記録
+title: "[Daily] "
+labels:
+  - daily
+
+body:
+  - type: input
+    id: date
+    attributes:
+      label: 日付
+      placeholder: 2026-08-02
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: 今日やったこと
+      placeholder: |
+        - GitHub Repository作成
+        - Projects設定
+        - README更新
+
+  - type: textarea
+    id: learned
+    attributes:
+      label: 今日学んだこと
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: アイデア・気付き
+
+  - type: textarea
+    id: challenge
+    attributes:
+      label: 困ったこと・課題
+
+  - type: textarea
+    id: tomorrow
+    attributes:
+      label: 明日やること
+      placeholder: |
+        - GitHub Actionsを試す
+        - learning/githubを更新
+
+  - type: dropdown
+    id: mood
+    attributes:
+      label: 今日の満足度
+      options:
+        - ⭐⭐⭐⭐⭐
+        - ⭐⭐⭐⭐☆
+        - ⭐⭐⭐☆☆
+        - ⭐⭐☆☆☆
+        - ⭐☆☆☆☆

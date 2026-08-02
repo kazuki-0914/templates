@@ -1,0 +1,33 @@
+name: Idea
+description: アイデア・構想
+title: "[Idea] "
+labels:
+  - idea
+
+body:
+  - type: input
+    id: title
+    attributes:
+      label: アイデア名
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 解決したい課題
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: アイデア内容
+
+  - type: textarea
+    id: target
+    attributes:
+      label: 想定ユーザー
+
+  - type: textarea
+    id: memo
+    attributes:
+      label: メモ

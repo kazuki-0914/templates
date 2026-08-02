@@ -1,0 +1,48 @@
+name: Task
+description: 作業タスク
+title: "[Task] "
+labels:
+  - task
+projects: ["Personal OS"] 
+assignees: 
+- kazuki-0914
+
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 概要
+      description: このタスクの概要
+    validations:
+      required: true
+
+  - type: textarea
+    id: purpose
+    attributes:
+      label: 目的
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: 作業内容
+      placeholder: |
+        - [ ]
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      placeholder: |
+        - [ ]
+        - [ ]
+
+  - type: textarea
+    id: reference
+    attributes:
+      label: 参考資料
