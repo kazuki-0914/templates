@@ -3,7 +3,6 @@ description: 作業タスク
 title: "[Task] "
 labels:
   - task
-projects: ["kazuki-0914/1"]
 assignees: 
 - kazuki-0914
 
